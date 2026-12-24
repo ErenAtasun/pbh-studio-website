@@ -1,0 +1,67 @@
+@font-face{font-family:'Marcellus';font-weight:400;src:url(marcellus-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Jost';font-weight:400;src:url(jost-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Jost';font-weight:500;src:url(jost-500.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:#26211f;font:400 18px/1.55 Jost,'Century Gothic',sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;object-fit:cover}
+h1,h2,p,dl,dd{margin:0}
+h1,h2,.ad{font-family:Marcellus,Georgia,serif;font-weight:400}
+a{color:inherit}
+.ornek{padding:8px 20px;background:#26211f;color:#fff;font-size:15px;text-align:center}
+.ust{display:flex;align-items:center;gap:32px;padding:22px 5vw}
+.ad{font-size:27px;text-decoration:none;margin-right:auto}
+.ust nav{display:flex;flex:none;gap:28px}
+.ust nav a{flex:none;text-decoration:none;font-size:17px;white-space:nowrap}
+.ust nav a:hover,.tel:hover{text-decoration:underline;text-underline-offset:4px}
+.dgm{display:inline-block;padding:12px 24px;border:0;border-radius:3px;background:#7b4a3c;color:#fff;font:500 17px/1.4 Jost,'Century Gothic',sans-serif;text-decoration:none;cursor:pointer}
+.dgm:hover{background:#623a2f}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #26211f;outline-offset:3px}
+.giris{display:flex;align-items:stretch;background:#f3edea}
+.giris .yazi{width:46%;padding:60px 4vw 60px 5vw;align-self:center}
+.giris img{width:54%;height:600px;object-position:50% 48%}
+h1{font-size:54px;line-height:1.12}
+.giris p{margin-top:20px;max-width:26em}
+.iki{display:flex;align-items:center;gap:24px}
+.tel{text-underline-offset:4px}
+.giris .saat{font-size:16px;color:#6a5e59}
+h2{font-size:34px;line-height:1.2}
+.fiyat{max-width:1060px;margin:0 auto;padding:84px 5vw 76px}
+.liste{display:flex;gap:64px;margin-top:28px}
+.liste dl{width:50%}
+.liste dl div,.yer dl div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid #e3dad6}
+.kucuk{margin-top:20px;font-size:16px;color:#6a5e59}
+.salon{display:flex;gap:10px;padding:0 5vw}
+.salon img{height:440px}
+.salon .a{width:50%}.salon .b,.salon .c{width:25%}
+.randevu{max-width:760px;margin:0 auto;padding:84px 5vw}
+form{margin-top:24px}
+label,legend{display:block;padding:0;font-size:16px;color:#6a5e59}
+select{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #cdc0ba;border-radius:3px;background:#fff;color:#26211f;font:400 18px/1.4 Jost,sans-serif}
+fieldset{margin:22px 0 0;padding:0;border:0;min-width:0}
+.sec{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.sec button{padding:10px 16px;border:1px solid #cdc0ba;border-radius:3px;background:#fff;color:#26211f;font:400 17px/1.3 Jost,sans-serif;cursor:pointer}
+.sec button[aria-pressed=true]{border-color:#7b4a3c;background:#7b4a3c;color:#fff}
+form .dgm{margin-top:26px}
+#sonuc{margin-top:16px}
+.yer{display:flex;gap:64px;padding:64px 5vw;background:#f3edea}
+.yer>div{width:50%}
+.yer p{margin-top:12px}
+.yer dl{margin-top:4px}
+footer{padding:24px 5vw 32px;font-size:15px;color:#6a5e59}
+@media (max-width:760px){
+ body{font-size:17px}
+ .ust{padding:16px 20px}.ust nav{display:none}.ad{font-size:24px}.ust .dgm{padding:9px 16px;font-size:16px}
+ .giris{flex-direction:column-reverse}
+ .giris .yazi,.giris img{width:100%}
+ .giris .yazi{padding:28px 20px 36px;align-self:stretch}
+ .giris img{height:390px;object-position:50% 46%}
+ h1{font-size:37px}.giris p{margin-top:14px}.iki{margin-top:20px!important}
+ h2{font-size:29px}
+ .fiyat{padding:52px 20px 44px}.liste{flex-direction:column;gap:0;margin-top:16px}.liste dl{width:100%}
+ .salon{flex-wrap:wrap;gap:6px;padding:0}.salon img{height:240px}.salon .a{width:100%}.salon .b,.salon .c{width:calc(50% - 3px)}
+ .randevu{padding:52px 20px}
+ .yer{flex-direction:column;gap:32px;padding:44px 20px}.yer>div{width:100%}
+ footer{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

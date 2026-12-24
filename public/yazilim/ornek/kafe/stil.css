@@ -1,0 +1,51 @@
+@font-face{font-family:'DM Serif Display';font-weight:400;src:url(dm-serif-display-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'DM Sans';font-weight:400;src:url(dm-sans-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'DM Sans';font-weight:500;src:url(dm-sans-500.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#20251d;font:400 17px/1.6 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;object-fit:cover}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.1}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:2px solid #a8321f;outline-offset:3px}
+.ornek{padding:8px 20px;background:#20251d;color:#fff;font-size:14px;text-align:center}
+.giris{position:relative}
+.giris img{height:700px;object-position:40% 62%}
+.kart{position:absolute;right:5vw;bottom:0;width:430px;padding:40px 40px 34px;background:#fff}
+h1{font-size:58px}
+.kart p{margin-top:14px}
+.iki{display:flex;align-items:center;gap:24px}
+.dgm{display:inline-block;padding:12px 22px;border-radius:6px;background:#a8321f;color:#fff;font-weight:500;text-decoration:none}
+.dgm:hover{background:#852616}
+.menu{max-width:1120px;margin:0 auto;padding:80px 5vw}
+h2{font-size:38px}
+.uc{display:flex;gap:24px;margin-top:28px}
+.urun{width:33.333%}
+.urun img{height:270px;border-radius:6px}
+h3{margin-top:16px;font-size:19px;font-weight:500;line-height:1.3}
+.urun p{color:#5c6357}
+b{font-weight:500}
+.liste{display:flex;gap:56px;margin-top:44px}
+.liste dl{width:50%}
+.liste dl div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid #dfe2da}
+.yer{display:flex;gap:48px;padding:60px 5vw;background:#20251d;color:#fff}
+.yer>div{width:33.333%}
+.yer h2{font-size:25px}
+.yer p{margin-top:10px;color:#d8dcd2}
+footer{padding:24px 5vw 32px;font-size:14px;color:#5c6357}
+@media (max-width:760px){
+ body{font-size:16px}
+ .giris img{height:400px;object-position:30% 62%}
+ .kart{position:static;width:auto;padding:28px 20px 8px}
+ h1{font-size:44px}h2{font-size:32px}
+ .menu{padding:44px 20px}
+ .uc{flex-direction:column;gap:0;margin-top:14px}
+ .urun{position:relative;width:100%;min-height:128px;padding:14px 0 14px 120px;border-bottom:1px solid #dfe2da}
+ .urun img{position:absolute;left:0;top:14px;width:100px;height:100px}
+ h3{margin-top:0;font-size:17px}.urun p{font-size:15px}
+ .liste{flex-direction:column;gap:0;margin-top:0}.liste dl{width:100%}
+ .yer{flex-direction:column;gap:28px;padding:44px 20px}.yer>div{width:100%}
+ footer{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

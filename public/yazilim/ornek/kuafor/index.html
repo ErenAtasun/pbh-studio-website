@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lale Kuaför (örnek site)</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<p class="ornek">Örnek site, gerçek bir salon değil. <a href="../../index.html#ornekler">PBH Yazılım’a dön</a></p>
+<header class="ust">
+  <a class="ad" href="#bas">Lale Kuaför</a>
+  <nav><a href="#fiyat">Hizmetler</a><a href="#salon">Salon</a><a href="#yer">Yer ve saatler</a></nav>
+  <a class="dgm" href="#randevu">Randevu al</a>
+</header>
+<main id="bas">
+  <section class="giris">
+    <div class="yazi">
+      <h1>Saç kesimi, renk ve gelin saçı</h1>
+      <p>Alsancak’ta, randevuyla çalışan küçük bir salonuz. Aynı saate iki kişi almıyoruz.</p>
+      <p class="iki"><a class="dgm" href="#randevu">Randevu al</a><a class="tel" href="#yer">Yol tarifi</a></p>
+      <p class="saat">Salıdan cumartesiye açığız</p>
+    </div>
+    <img src="salon.jpg" alt="Salonda saç kurutan kuaför ve müşterisi">
+  </section>
+
+  <section class="fiyat" id="fiyat">
+    <h2>Hizmetler ve fiyatlar</h2>
+    <div class="liste">
+      <dl>
+        <div><dt>Kadın saç kesimi</dt><dd>650 TL</dd></div>
+        <div><dt>Fön</dt><dd>300 TL</dd></div>
+        <div><dt>Kesim ve fön</dt><dd>850 TL</dd></div>
+        <div><dt>Topuz</dt><dd>1.200 TL</dd></div>
+      </dl>
+      <dl>
+        <div><dt>Dip boya</dt><dd>1.100 TL</dd></div>
+        <div><dt>Balyaj</dt><dd>3.500 TL’den</dd></div>
+        <div><dt>Keratin bakım</dt><dd>2.400 TL</dd></div>
+        <div><dt>Gelin saçı (prova dahil)</dt><dd>6.000 TL</dd></div>
+      </dl>
+    </div>
+    <p class="kucuk">Renk işlemlerinin fiyatı saç boyuna göre değişir, salonda bakıp söyleriz.</p>
+  </section>
+
+  <section class="salon" id="salon">
+    <img class="a" src="ayna.jpg" alt="Salondaki ayna ve koltuk">
+    <img class="b" src="balyaj.jpg" alt="Balyaj yapılmış uzun saç">
+    <img class="c" src="masa.jpg" alt="Maşayla şekil verilen saç">
+  </section>
+
+  <section class="randevu" id="randevu">
+    <h2>Randevu</h2>
+    <form id="form">
+      <label>Hizmet
+        <select id="hizmet"><option>Kesim ve fön</option><option>Kadın saç kesimi</option><option>Fön</option><option>Dip boya</option><option>Balyaj</option><option>Gelin saçı</option></select>
+      </label>
+      <fieldset><legend>Gün</legend><div class="sec" id="gun"></div></fieldset>
+      <fieldset><legend>Saat</legend><div class="sec" id="saat"></div></fieldset>
+      <button class="dgm" type="submit">Randevu iste</button>
+      <p id="sonuc" role="status"></p>
+    </form>
+  </section>
+
+  <section class="yer" id="yer">
+    <div><h2>Yer</h2><p>Örnek Sokak No: 12<br>Alsancak, İzmir</p><p>0232 000 00 00</p></div>
+    <div><h2>Saatler</h2><dl><div><dt>Salı – Cuma</dt><dd>10.00 – 20.00</dd></div><div><dt>Cumartesi</dt><dd>09.00 – 20.00</dd></div><div><dt>Pazar, Pazartesi</dt><dd>Kapalı</dd></div></dl></div>
+  </section>
+</main>
+<footer>
+  <p>Bu sayfadaki işletme, adres ve fiyatlar örnektir.</p>
+  <p>Fotoğraflar: Daniel, Giorgio Trovato, Jessie Dee Dabrowski (Unsplash)</p>
+</footer>
+<script src="randevu.js"></script>
+</body>
+</html>
